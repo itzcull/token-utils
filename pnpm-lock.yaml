@@ -60,7 +60,7 @@ catalogs:
   utils:
     tinyexec:
       specifier: ^1.0.2
-      version: 1.0.2
+      version: 1.3.1
 
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@8.3.8000
@@ -97,7 +97,7 @@ importers:
         version: 2.13.1
       tinyexec:
         specifier: catalog:utils
-        version: 1.0.2
+        version: 1.3.1
       tsx:
         specifier: catalog:cli
         version: 4.21.1
@@ -3447,10 +3447,6 @@ packages:
   tinyexec@0.3.2:
     resolution: {integrity: sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqmUscPYoknOoWCWfj/5/ABTMRi69FrKU5ffPVh5QcFikpWJI/P1ocHA==}
 
-  tinyexec@1.0.2:
-    resolution: {integrity: sha512-W/KYk+NFhkmsYpuHq5JykngiOCnxeVL8v8dFnqxSD8qEEdRfXk1SDM6JzNqcERbcGYj9tMrDQBYV9cjgnunFIg==}
-    engines: {node: '>=18'}
-
   tinyexec@1.3.1:
     resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
     engines: {node: '>=18'}
@@ -3707,14 +3703,14 @@ snapshots:
   '@antfu/install-pkg@1.1.0':
     dependencies:
       package-manager-detector: 1.3.0
-      tinyexec: 1.0.2
+      tinyexec: 1.3.1
 
   '@antfu/ni@28.1.0':
     dependencies:
       ansis: 4.2.0
       fzf: 0.5.2
       package-manager-detector: 1.6.0
-      tinyexec: 1.0.2
+      tinyexec: 1.3.1
       tinyglobby: 0.2.15
 
   '@babel/code-frame@7.27.1':
@@ -4928,7 +4924,7 @@ snapshots:
       jsonc-parser: 3.3.1
       package-manager-detector: 1.6.0
       semver: 7.7.3
-      tinyexec: 1.0.2
+      tinyexec: 1.3.1
       tinyglobby: 0.2.15
       yaml: 2.8.3
     transitivePeerDependencies:
@@ -6840,8 +6836,6 @@ snapshots:
   tinybench@6.2.4: {}
 
   tinyexec@0.3.2: {}
-
-  tinyexec@1.0.2: {}
 
   tinyexec@1.3.1: {}
 
